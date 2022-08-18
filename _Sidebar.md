@@ -1,4 +1,4 @@
-<h1><a href="https://github.com/hyerimJU/StudySpace/wiki">Home</a></h1>
+<h1><a href="https://github.com/hyerimJU/StudySpace/wiki">:memo: Home</a></h1>
 <h1> Visual Studio Code </h1>
   <ul>
     <li><a href="https://github.com/hyerimJU/StudySpace/wiki/Start">:apple: Start</a></li>
