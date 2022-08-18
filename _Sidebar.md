@@ -1,10 +1,10 @@
-<h1><a href="https://github.com/hyerimJU/StudySpace/wiki">Home</h1>
+<h1><a href="https://github.com/hyerimJU/StudySpace/wiki">Home</a></h1>
 <h1> Visual Studio Code </h1>
   <ul>
-    <li>Start</li>
-    <li>HTML</li>
-    <li>CSS</li>
-    <li>JS</li>
+    <li><a href="https://github.com/hyerimJU/StudySpace/wiki/Start">Start</a></li>
+    <li><a href="https://github.com/hyerimJU/StudySpace/wiki/HTML">HTML</a></li>
+    <li><a href="https://github.com/hyerimJU/StudySpace/wiki/CSS">CSS</a></li>
+    <li><a href="https://github.com/hyerimJU/StudySpace/wiki/JS">JS</a></li>
   </ul>
 <h1> Design </h1>
 <h1> Color </h1>
