@@ -7,4 +7,4 @@
     <li><a href="https://github.com/hyerimJU/StudySpace/wiki/JS">JS</a></li>
   </ul>
 <h1> Design </h1>
-<h1> Color </h1>
+<h1> :art: Color </h1>
